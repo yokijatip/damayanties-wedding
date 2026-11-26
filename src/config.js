@@ -18,7 +18,7 @@ export const invite = {
     {
       title: 'Wedding Ceremony & Reception',
       time: '09.00 - 13.00 WIB',
-      place: 'Lalana Space', // ganti kalau nama tempatnya berbeda
+      place: 'Ponyo® Resto & Wedding - Malabar Bandung', // ganti kalau nama tempatnya berbeda
       address: 'Jl. Malabar No.60, Malabar, Kec. Lengkong, Kota Bandung, Jawa Barat 40111',
       mapsUrl: 'https://maps.app.goo.gl/cHNfrFK6YZjZuwJ46?g_st=ic'
     }
