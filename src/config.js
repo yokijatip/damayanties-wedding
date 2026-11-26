@@ -8,26 +8,19 @@ export const invite = {
   groomParents: 'Son of Mr. R. Erzi Rizal & Mrs. Helga Handarawati',
   short: 'Damayantie & Garzia',
 
-  // dipakai countdown dan file kalender: jam akad 10.00 WIB
-  dateISO: '2026-12-02T10:00:00+07:00',
+  // dipakai countdown dan file kalender: acara mulai 09.00 WIB
+  dateISO: '2026-12-02T09:00:00+07:00',
   dateLabel: '2 December 2026',
   monthYear: 'December 2026',
   day: '02',
 
   events: [
     {
-      title: 'Wedding Ceremony',
-      time: '10.00 WIB',
-      place: 'KUA (Office of Religious Affairs)',
-      address: '', // isi nama/alamat KUA
-      mapsUrl: '' // isi link Google Maps KUA (kosongkan kalau tidak ada)
-    },
-    {
-      title: 'Reception',
-      time: '', // isi jamnya, misalnya '12.00 WIB'
-      place: 'Lalana Space',
-      address: '', // isi alamat Lalana Space
-      mapsUrl: 'https://maps.app.goo.gl/mLvbYBr61J9Zht9H6?g_st=ic'
+      title: 'Wedding Ceremony & Reception',
+      time: '09.00 - 13.00 WIB',
+      place: 'Lalana Space', // ganti kalau nama tempatnya berbeda
+      address: 'Jl. Malabar No.60, Malabar, Kec. Lengkong, Kota Bandung, Jawa Barat 40111',
+      mapsUrl: 'https://maps.app.goo.gl/cHNfrFK6YZjZuwJ46?g_st=ic'
     }
   ],
 
