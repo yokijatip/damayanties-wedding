@@ -38,9 +38,6 @@ import { invite } from "../config.js";
   const target = new Date(
     document.getElementById("count").dataset.target,
   ).getTime();
-  const target = new Date(
-    document.getElementById("count").dataset.target,
-  ).getTime();
   const set = (id, v) => (document.getElementById(id).textContent = v);
   function tick() {
     const t = Math.max(0, target - Date.now());
