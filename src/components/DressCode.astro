@@ -1,0 +1,19 @@
+---
+import { invite } from "../config.js";
+const { title, note, colors } = invite.dressCode;
+---
+
+<section>
+  <h2>{title}</h2>
+  <p class="small" style="margin-top:6px">
+    {note}
+  </p>
+  <div class="swatches">
+    {colors.map((c) => (
+      <div class="swatch">
+        <span class="dot" style={`background:${c.hex}`}></span>
+        <span>{c.name}</span>
+      </div>
+    ))}
+  </div>
+</section>

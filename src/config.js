@@ -27,6 +27,15 @@ export const invite = {
   ayat: 'Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya.',
   ayatRef: 'QS. Ar-Rum: 21',
 
+  dressCode: {
+    title: 'Dress Code',
+    note: 'We would be delighted to see you in these colors.',
+    colors: [
+      { name: 'Mahogany', hex: '#4a0a05' },
+      { name: 'Dusty Pink', hex: '#d19c9b' }
+    ]
+  },
+
   accounts: [
     { bank: 'Bank Jago', number: '503919222576', name: 'Garzia Rizaldi' },
     { bank: 'ShopeePay / GoPay', number: '087739008832', name: 'Damayantie Nur Aisyah' }

@@ -403,3 +403,26 @@ textarea {
     transition: none;
   }
 }
+.swatches {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  margin-top: 22px;
+}
+.swatch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.dot {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  box-shadow:
+    0 4px 10px var(--shadow),
+    inset 0 0 0 3px rgba(255, 255, 255, 0.35);
+}

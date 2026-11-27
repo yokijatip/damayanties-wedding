@@ -1,17 +1,19 @@
 ---
-import Layout from '../layouts/Layout.astro';
-import Cover from '../components/Cover.astro';
-import Intro from '../components/Intro.astro';
-import Couple from '../components/Couple.astro';
-import Countdown from '../components/Countdown.astro';
-import Venue from '../components/Venue.astro';
-import Gallery from '../components/Gallery.astro';
-import Gift from '../components/Gift.astro';
-import Wishes from '../components/Wishes.astro';
-import Thanks from '../components/Thanks.astro';
-import Floating from '../components/Floating.astro';
-import { invite } from '../config.js';
+import Layout from "../layouts/Layout.astro";
+import Cover from "../components/Cover.astro";
+import Intro from "../components/Intro.astro";
+import Couple from "../components/Couple.astro";
+import Countdown from "../components/Countdown.astro";
+import Venue from "../components/Venue.astro";
+import Gallery from "../components/Gallery.astro";
+import Gift from "../components/Gift.astro";
+import Wishes from "../components/Wishes.astro";
+import Thanks from "../components/Thanks.astro";
+import Floating from "../components/Floating.astro";
+import { invite } from "../config.js";
+import DressCode from "../components/DressCode.astro";
 ---
+
 <Layout title={`Wedding Invitation ${invite.short}`}>
   <Cover />
   <main class="wrap">
@@ -19,6 +21,7 @@ import { invite } from '../config.js';
     <Couple />
     <Countdown />
     <Venue />
+    <DressCode />
     <Gallery />
     <Gift />
     <Wishes />
