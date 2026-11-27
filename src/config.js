@@ -31,7 +31,7 @@ export const invite = {
     title: 'Dress Code',
     note: 'We would be delighted to see you in these colors.',
     colors: [
-      { name: 'Mahogany', hex: '#4a0a05' },
+      { name: 'Mahogany', hex: '#361509' },
       { name: 'Dusty Pink', hex: '#d19c9b' }
     ]
   },
